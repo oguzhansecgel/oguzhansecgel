@@ -1,1 +1,1 @@
-/home/runner/work/_temp/eb96f433-d071-4846-9d24-86aa5ae8abe1.sh: line 1: wakatime-cli: command not found
+/home/runner/work/_temp/9ebc9167-9206-4e01-b98d-261a029aae16.sh: line 1: wakatime-cli: command not found
